@@ -27,11 +27,11 @@ export const sendOrderEmail = async (orderDetails) => {
   };
 
   return emailjs.send(
-    "service_gndfkud",
-    "template_3ts50xh",
+    import.meta.env.VITE_EMAILJS_SERVICE_ID,
+    import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
     templateParams,
     {
-      publicKey: "Ga5UYja8kxCqfSGxy"
+      publicKey: import.meta.env.VITE_EMAILJS_PUBLIC_KEY
     }
   );
 };
