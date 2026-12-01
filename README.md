@@ -1,16 +1,54 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# LUMIÈRE SKIN ✨
 
-Currently, two official plugins are available:
+A responsive skincare e-commerce demo built with React and Firebase.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## About the Project
 
-## React Compiler
+LUMIÈRE SKIN is a modern skincare e-commerce web application created as a portfolio project to demonstrate frontend development, Firebase integration, authentication, and basic e-commerce functionality.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+- Responsive design for desktop and mobile
+- Customer registration and login
+- Product browsing and category filtering
+- Shopping cart functionality
+- Checkout with Cash on Delivery
+- Order placement and order history
+- Email order confirmation
+- Admin dashboard
+- Product management (add, edit, delete)
+- Order management and status updates
+- Firebase Authentication and Firestore Database
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Technologies Used
+
+- React.js
+- JavaScript
+- CSS3
+- Firebase Authentication
+- Cloud Firestore
+- EmailJS
+- Vite
+
+## Project Purpose
+
+This project was developed for learning and portfolio demonstration purposes. Products and orders are sample/demo data, not a real commercial store.
+
+## Run Locally
+
+1. Clone the repository.
+2. Install dependencies:
+
+   npm install
+
+3. Configure Firebase and EmailJS credentials.
+4. Start the development server:
+
+   npm run dev
+
+## Developer
+
+Muskan Amin
+
+GitHub: https://github.com/muskan20-creator
